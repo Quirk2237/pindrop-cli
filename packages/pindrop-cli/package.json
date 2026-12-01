@@ -1,0 +1,39 @@
+{
+  "name": "pindrop",
+  "version": "0.1.6",
+  "description": "Zero-dependency CLI for PinDrop visual client feedback pins. Browser OAuth login, instant project creation, pin context & screenshots, and agent skill setup.",
+  "type": "module",
+  "bin": {
+    "pindrop": "cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/",
+    "skill/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quirk2237/pindrop-cli.git",
+    "directory": "packages/pindrop-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/Quirk2237/pindrop-cli/issues"
+  },
+  "homepage": "https://www.pindrop.page/guide",
+  "license": "MIT",
+  "keywords": [
+    "pindrop",
+    "cli",
+    "feedback",
+    "pins",
+    "coding-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp"
+  ]
+}

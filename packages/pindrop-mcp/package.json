@@ -1,0 +1,34 @@
+{
+  "name": "pindrop-mcp",
+  "version": "0.1.0",
+  "description": "One-command installer for the PinDrop remote MCP server. Detects your AI client (Claude Code, Codex, Cursor, Claude Desktop) and registers PinDrop's hosted MCP for you.",
+  "type": "module",
+  "bin": {
+    "pindrop-mcp": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quirk2237/pindrop-cli.git",
+    "directory": "packages/pindrop-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/Quirk2237/pindrop-cli/issues"
+  },
+  "keywords": [
+    "pindrop",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "codex",
+    "cursor"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.pindrop.page/mcp"
+}
